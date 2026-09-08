@@ -1,0 +1,487 @@
+{
+  "scope": "Scalar exact arithmetic for the analytic proof; no search or simulation",
+  "number_of_checks": 34,
+  "all_pass": true,
+  "values": {
+    "uncertain_theta0_fee_both_leakage_levels": {
+      "exact": "199/675",
+      "decimal": 0.2948148148148148
+    },
+    "uncertain_theta1_high_fee": {
+      "exact": "199/375",
+      "decimal": 0.5306666666666666
+    },
+    "uncertain_theta1_low_optimal_fee_strict_lower_bound": {
+      "exact": "10241/15300",
+      "decimal": 0.6693464052287582
+    },
+    "uncertain_theta1_fee_drop_strict_lower_bound": {
+      "exact": "10609/76500",
+      "decimal": 0.1386797385620915
+    },
+    "deterministic_theta0_fee_both_leakage_levels": {
+      "exact": "8/27",
+      "decimal": 0.2962962962962963
+    },
+    "deterministic_theta1_high_fee": {
+      "exact": "8/15",
+      "decimal": 0.5333333333333333
+    },
+    "deterministic_theta1_low_optimal_fee_strict_lower_bound": {
+      "exact": "343/510",
+      "decimal": 0.6725490196078432
+    },
+    "low_leakage_corrected_policy_gain_lower_bound_probability": {
+      "exact": "8/225",
+      "decimal": 0.035555555555555556
+    },
+    "high_leakage_retained_low_threshold_regret_strict_lower_bound_probability": {
+      "exact": "31/9000",
+      "decimal": 0.0034444444444444444
+    }
+  },
+  "checks": [
+    {
+      "name": "deterministic_singleton_positive_at_global_target",
+      "lhs": {
+        "exact": "2/3",
+        "decimal": 0.6666666666666666
+      },
+      "relation": ">",
+      "rhs": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "pass_": true
+    },
+    {
+      "name": "deterministic_theta0_multi_fails_at_low",
+      "lhs": {
+        "exact": "1",
+        "decimal": 1.0
+      },
+      "relation": "<",
+      "rhs": {
+        "exact": "14/5",
+        "decimal": 2.8
+      },
+      "pass_": true
+    },
+    {
+      "name": "deterministic_theta0_multi_fails_at_high",
+      "lhs": {
+        "exact": "1",
+        "decimal": 1.0
+      },
+      "relation": "<",
+      "rhs": {
+        "exact": "10",
+        "decimal": 10.0
+      },
+      "pass_": true
+    },
+    {
+      "name": "deterministic_theta1_low_all_K2_fail_below_bound",
+      "lhs": {
+        "exact": "598/255",
+        "decimal": 2.3450980392156864
+      },
+      "relation": "<",
+      "rhs": {
+        "exact": "14/5",
+        "decimal": 2.8
+      },
+      "pass_": true
+    },
+    {
+      "name": "deterministic_theta1_low_all_K3_fail_below_bound",
+      "lhs": {
+        "exact": "513/170",
+        "decimal": 3.0176470588235293
+      },
+      "relation": "<",
+      "rhs": {
+        "exact": "56/5",
+        "decimal": 11.2
+      },
+      "pass_": true
+    },
+    {
+      "name": "deterministic_theta1_exhibit_all_K1_succeed",
+      "lhs": {
+        "exact": "20/9",
+        "decimal": 2.2222222222222223
+      },
+      "relation": ">",
+      "rhs": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "pass_": true
+    },
+    {
+      "name": "deterministic_theta1_exhibit_all_K2_succeed",
+      "lhs": {
+        "exact": "164/45",
+        "decimal": 3.6444444444444444
+      },
+      "relation": ">",
+      "rhs": {
+        "exact": "14/5",
+        "decimal": 2.8
+      },
+      "pass_": true
+    },
+    {
+      "name": "deterministic_theta1_exhibit_all_K3_fail",
+      "lhs": {
+        "exact": "79/15",
+        "decimal": 5.266666666666667
+      },
+      "relation": "<",
+      "rhs": {
+        "exact": "56/5",
+        "decimal": 11.2
+      },
+      "pass_": true
+    },
+    {
+      "name": "deterministic_theta1_high_all_K2_fail_below_bound",
+      "lhs": {
+        "exact": "727337/155550",
+        "decimal": 4.675904853744776
+      },
+      "relation": "<",
+      "rhs": {
+        "exact": "10",
+        "decimal": 10.0
+      },
+      "pass_": true
+    },
+    {
+      "name": "deterministic_theta1_high_all_K3_fail_below_bound",
+      "lhs": {
+        "exact": "675487/103700",
+        "decimal": 6.513857280617165
+      },
+      "relation": "<",
+      "rhs": {
+        "exact": "40",
+        "decimal": 40.0
+      },
+      "pass_": true
+    },
+    {
+      "name": "deterministic_strict_fee_drop_lower_bound",
+      "lhs": {
+        "exact": "343/510",
+        "decimal": 0.6725490196078432
+      },
+      "relation": ">",
+      "rhs": {
+        "exact": "8/15",
+        "decimal": 0.5333333333333333
+      },
+      "pass_": true
+    },
+    {
+      "name": "uncertain_singleton_positive_at_global_target",
+      "lhs": {
+        "exact": "157/300",
+        "decimal": 0.5233333333333333
+      },
+      "relation": ">",
+      "rhs": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "pass_": true
+    },
+    {
+      "name": "uncertain_theta0_multi_fails_at_low",
+      "lhs": {
+        "exact": "109/90",
+        "decimal": 1.211111111111111
+      },
+      "relation": "<",
+      "rhs": {
+        "exact": "14/5",
+        "decimal": 2.8
+      },
+      "pass_": true
+    },
+    {
+      "name": "uncertain_theta0_multi_fails_at_high",
+      "lhs": {
+        "exact": "109/90",
+        "decimal": 1.211111111111111
+      },
+      "relation": "<",
+      "rhs": {
+        "exact": "10",
+        "decimal": 10.0
+      },
+      "pass_": true
+    },
+    {
+      "name": "uncertain_theta1_low_all_K2_fail_below_bound",
+      "lhs": {
+        "exact": "37159/15300",
+        "decimal": 2.4286928104575165
+      },
+      "relation": "<",
+      "rhs": {
+        "exact": "63/25",
+        "decimal": 2.52
+      },
+      "pass_": true
+    },
+    {
+      "name": "uncertain_theta1_low_all_K3_fail_below_bound",
+      "lhs": {
+        "exact": "158/51",
+        "decimal": 3.0980392156862746
+      },
+      "relation": "<",
+      "rhs": {
+        "exact": "252/25",
+        "decimal": 10.08
+      },
+      "pass_": true
+    },
+    {
+      "name": "uncertain_theta1_exhibit_all_K1_succeed",
+      "lhs": {
+        "exact": "5633/2700",
+        "decimal": 2.0862962962962963
+      },
+      "relation": ">",
+      "rhs": {
+        "exact": "0",
+        "decimal": 0.0
+      },
+      "pass_": true
+    },
+    {
+      "name": "uncertain_theta1_exhibit_all_K2_succeed",
+      "lhs": {
+        "exact": "9457/2700",
+        "decimal": 3.5025925925925927
+      },
+      "relation": ">",
+      "rhs": {
+        "exact": "77/25",
+        "decimal": 3.08
+      },
+      "pass_": true
+    },
+    {
+      "name": "uncertain_theta1_exhibit_all_K3_fail",
+      "lhs": {
+        "exact": "961/180",
+        "decimal": 5.338888888888889
+      },
+      "relation": "<",
+      "rhs": {
+        "exact": "252/25",
+        "decimal": 10.08
+      },
+      "pass_": true
+    },
+    {
+      "name": "uncertain_theta1_high_all_K2_fail_below_bound",
+      "lhs": {
+        "exact": "4434241/933300",
+        "decimal": 4.751142183649416
+      },
+      "relation": "<",
+      "rhs": {
+        "exact": "9",
+        "decimal": 9.0
+      },
+      "pass_": true
+    },
+    {
+      "name": "uncertain_theta1_high_all_K3_fail_below_bound",
+      "lhs": {
+        "exact": "2047571/311100",
+        "decimal": 6.581713275474124
+      },
+      "relation": "<",
+      "rhs": {
+        "exact": "36",
+        "decimal": 36.0
+      },
+      "pass_": true
+    },
+    {
+      "name": "uncertain_strict_fee_drop_lower_bound",
+      "lhs": {
+        "exact": "10241/15300",
+        "decimal": 0.6693464052287582
+      },
+      "relation": ">",
+      "rhs": {
+        "exact": "199/375",
+        "decimal": 0.5306666666666666
+      },
+      "pass_": true
+    },
+    {
+      "name": "any_entry_above_high_bound_below_singleton_max",
+      "lhs": {
+        "exact": "428213/1000000",
+        "decimal": 0.428213
+      },
+      "relation": "<",
+      "rhs": {
+        "exact": "4/9",
+        "decimal": 0.4444444444444444
+      },
+      "pass_": true
+    },
+    {
+      "name": "exhibit_probability",
+      "lhs": {
+        "exact": "12/25",
+        "decimal": 0.48
+      },
+      "relation": "=",
+      "rhs": {
+        "exact": "12/25",
+        "decimal": 0.48
+      },
+      "pass_": true
+    },
+    {
+      "name": "exhibit_beats_all_low_thresholds",
+      "lhs": {
+        "exact": "8/225",
+        "decimal": 0.035555555555555556
+      },
+      "relation": "=",
+      "rhs": {
+        "exact": "8/225",
+        "decimal": 0.035555555555555556
+      },
+      "pass_": true
+    },
+    {
+      "name": "low_threshold_policy_high_leakage_regret_bound",
+      "lhs": {
+        "exact": "31/9000",
+        "decimal": 0.0034444444444444444
+      },
+      "relation": "=",
+      "rhs": {
+        "exact": "31/9000",
+        "decimal": 0.0034444444444444444
+      },
+      "pass_": true
+    },
+    {
+      "name": "any_entry_above_high_bound_below_low_boundary_singletons",
+      "lhs": {
+        "exact": "428213/1000000",
+        "decimal": 0.428213
+      },
+      "relation": "<",
+      "rhs": {
+        "exact": "441/1000",
+        "decimal": 0.441
+      },
+      "pass_": true
+    },
+    {
+      "name": "positive_option_sufficient_threshold",
+      "lhs": {
+        "exact": "21/110",
+        "decimal": 0.19090909090909092
+      },
+      "relation": "=",
+      "rhs": {
+        "exact": "21/110",
+        "decimal": 0.19090909090909092
+      },
+      "pass_": true
+    },
+    {
+      "name": "all_used_thresholds_option_positive",
+      "lhs": {
+        "exact": "7/10",
+        "decimal": 0.7
+      },
+      "relation": ">",
+      "rhs": {
+        "exact": "21/110",
+        "decimal": 0.19090909090909092
+      },
+      "pass_": true
+    },
+    {
+      "name": "theta0_uncertain_global_fee",
+      "lhs": {
+        "exact": "199/675",
+        "decimal": 0.2948148148148148
+      },
+      "relation": "=",
+      "rhs": {
+        "exact": "199/675",
+        "decimal": 0.2948148148148148
+      },
+      "pass_": true
+    },
+    {
+      "name": "theta1_uncertain_high_global_fee",
+      "lhs": {
+        "exact": "199/375",
+        "decimal": 0.5306666666666666
+      },
+      "relation": "=",
+      "rhs": {
+        "exact": "199/375",
+        "decimal": 0.5306666666666666
+      },
+      "pass_": true
+    },
+    {
+      "name": "theta1_uncertain_low_fee_lower_bound",
+      "lhs": {
+        "exact": "10241/15300",
+        "decimal": 0.6693464052287582
+      },
+      "relation": "=",
+      "rhs": {
+        "exact": "10241/15300",
+        "decimal": 0.6693464052287582
+      },
+      "pass_": true
+    },
+    {
+      "name": "theta1_uncertain_exhibit_fee",
+      "lhs": {
+        "exact": "956/675",
+        "decimal": 1.4162962962962964
+      },
+      "relation": "=",
+      "rhs": {
+        "exact": "956/675",
+        "decimal": 1.4162962962962964
+      },
+      "pass_": true
+    },
+    {
+      "name": "theta0_uncertain_no_entry_endpoint",
+      "lhs": {
+        "exact": "299/300",
+        "decimal": 0.9966666666666667
+      },
+      "relation": "=",
+      "rhs": {
+        "exact": "299/300",
+        "decimal": 0.9966666666666667
+      },
+      "pass_": true
+    }
+  ]
+}

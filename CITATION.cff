@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the associated article when using these materials."
+title: "Reproduction materials for When Entry Fees Finance Auction Losses"
+type: software
+authors:
+  - family-names: Bodon
+    given-names: Mateo
+    affiliation: "Yale University, New Haven, Connecticut, USA"
+    orcid: "https://orcid.org/0009-0004-5012-835X"
+version: "1.0.0"
+license: MIT
+abstract: "Greater information leakage can make a lower auction entry fee optimal when fee revenue finances losses. The paper explains the switch from preserving auctions with two entrants to encouraging successful singletons, establishes the screening benchmark, and measures the success lost by retaining or transferring a policy."
+keywords:
+  - default auctions
+  - endogenous entry
+  - information leakage
+  - loss absorption
+  - comparative statics

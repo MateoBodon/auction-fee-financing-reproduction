@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "counts": {
+    "grid": 505,
+    "cutoffs": 101,
+    "sampling": 9
+  },
+  "summary": [
+    {
+      "gamma": 0.1,
+      "printed_fee": 0.1,
+      "correct_fee": 0.08,
+      "regret_percentage_points": 0.12510480874515784,
+      "gain_percentage_points": 76.84544020016033,
+      "expected_entrant_increase": 0.16272708683324089
+    },
+    {
+      "gamma": 0.3,
+      "printed_fee": 0.2,
+      "correct_fee": 0.19,
+      "regret_percentage_points": 0.03561096852043866,
+      "gain_percentage_points": 74.95225413119942,
+      "expected_entrant_increase": 0.03627887078855557
+    },
+    {
+      "gamma": 0.5,
+      "printed_fee": 0.26,
+      "correct_fee": 0.25,
+      "regret_percentage_points": 0.01612349964227322,
+      "gain_percentage_points": 71.16765674789261,
+      "expected_entrant_increase": 0.026983860533731918
+    },
+    {
+      "gamma": 0.7,
+      "printed_fee": 0.3,
+      "correct_fee": 0.29,
+      "regret_percentage_points": 0.003624084529152416,
+      "gain_percentage_points": 68.32099804749672,
+      "expected_entrant_increase": 0.02287392296666163
+    },
+    {
+      "gamma": 0.9,
+      "printed_fee": 0.34,
+      "correct_fee": 0.33,
+      "regret_percentage_points": 0.008375443317198972,
+      "gain_percentage_points": 66.02308328827854,
+      "expected_entrant_increase": 0.019747308692655285
+    }
+  ],
+  "minimum_best_second_gap": 2.9288064233190525e-05,
+  "maximum_sampling_absolute_z": 1.2385168007361516,
+  "independent_inventory_integrals": [
+    {
+      "gamma": 0.1,
+      "fee": 0.08,
+      "inventory_integral": 0.8908695371456207,
+      "stored": 0.8908695371456206,
+      "absolute_difference": 1.1102230246251565e-16,
+      "quad_estimate_plus_tail": 2.6915737453674223e-14
+    },
+    {
+      "gamma": 0.1,
+      "fee": 0.1,
+      "inventory_integral": 0.8896184890581692,
+      "stored": 0.889618489058169,
+      "absolute_difference": 2.220446049250313e-16,
+      "quad_estimate_plus_tail": 1.6954795441939463e-14
+    },
+    {
+      "gamma": 0.9,
+      "fee": 0.33,
+      "inventory_integral": 0.6739380035492772,
+      "stored": 0.6739380035492774,
+      "absolute_difference": 1.1102230246251565e-16,
+      "quad_estimate_plus_tail": 1.1616259411266119e-14
+    },
+    {
+      "gamma": 0.9,
+      "fee": 0.0,
+      "inventory_integral": 0.013707170666491998,
+      "stored": 0.013707170666492,
+      "absolute_difference": 1.734723475976807e-18,
+      "quad_estimate_plus_tail": 1.794543311559661e-16
+    }
+  ],
+  "sampling_scope": "Supplied sampling rows and code checked; random states not regenerated.",
+  "scope": "Compares supplied sampling results and evaluates four independent inventory-coordinate integrals."
+}

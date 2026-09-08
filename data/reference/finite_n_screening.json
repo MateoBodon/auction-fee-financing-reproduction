@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "scope": "Finite implementation checks supporting the analytical screening proof.",
+  "arithmetic": "Python standard-library Fraction for 2844 structural checks and exact root brackets; 77 additional floating-point solver/overflow crosschecks. Exact brackets use 90 rational bisections.",
+  "counts": {
+    "exact_derivative_identities": 264,
+    "exact_n3_closed_forms": 91,
+    "exact_combinatorial_strict_bounds": 1953,
+    "certified_optimum_bounds": 66,
+    "certified_monotone_comparisons": 66,
+    "direct_objective_comparisons": 396,
+    "uniform_n3_recoveries": 8,
+    "stable_solver_crosschecks": 69,
+    "near_zero_overflow_guards": 8
+  },
+  "total_checks": 2921,
+  "examples": [
+    {
+      "N": 2,
+      "loss_quantiles": [
+        "0",
+        "1"
+      ],
+      "q_lower_exact": "1/2",
+      "q_upper_exact": "618970019642690137449562113/1237940039285380274899124224",
+      "q_display": 0.5,
+      "B_exact": "0",
+      "success_display": 0.5
+    },
+    {
+      "N": 3,
+      "loss_quantiles": [
+        "0",
+        "1/4",
+        "1"
+      ],
+      "q_lower_exact": "1/2",
+      "q_upper_exact": "618970019642690137449562113/1237940039285380274899124224",
+      "q_display": 0.5,
+      "B_exact": "1/8",
+      "success_display": 0.75
+    },
+    {
+      "N": 5,
+      "loss_quantiles": [
+        "0",
+        "1/16",
+        "1/4",
+        "9/16",
+        "1"
+      ],
+      "q_lower_exact": "619543355611079244093747633/1237940039285380274899124224",
+      "q_upper_exact": "309771677805539622046873817/618970019642690137449562112",
+      "q_display": 0.5004631371069637,
+      "B_exact": "9/64",
+      "success_display": 0.9374624006880433
+    },
+    {
+      "N": 10,
+      "loss_quantiles": [
+        "0",
+        "1/81",
+        "4/81",
+        "1/9",
+        "16/81",
+        "25/81",
+        "4/9",
+        "49/81",
+        "64/81",
+        "1"
+      ],
+      "q_lower_exact": "311225597405765006394676633/618970019642690137449562112",
+      "q_upper_exact": "622451194811530012789353267/1237940039285380274899124224",
+      "q_display": 0.5028120709068021,
+      "B_exact": "4/27",
+      "success_display": 0.9979768817266879
+    }
+  ]
+}

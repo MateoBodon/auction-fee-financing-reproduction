@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "title": "auction-fee-financing-reproduction",
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 48,
+      "sha256": "574d52d3d2c33a501582d73751f25a5833374c732b08263825b8948807617ed5"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 838,
+      "sha256": "5d5a58d06435a4ad0a9f91faecd5124d19e3e4fc127f9fe8d4c9342d1bd4b35a"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1068,
+      "sha256": "9cdd78ca82546fcffcb90f40afbc03e5766197f1c6484e9eb8471e19e6123aad"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2362,
+      "sha256": "69bfb6b53bdd1687e75de0ddffd29695ba02b0b5fbde35f699f8d0034354357e"
+    },
+    {
+      "path": "REPRODUCE.md",
+      "bytes": 3086,
+      "sha256": "d6d42723be6a910f0f59557b168260e02987a9d03a0748cf5e23f26be550062e"
+    },
+    {
+      "path": "RIGHTS.md",
+      "bytes": 419,
+      "sha256": "2e1e40e3ea3565dc8bf3c1fb7775a23ab142ce6adfe82818427daf8d907f09c0"
+    },
+    {
+      "path": "code/auction.py",
+      "bytes": 3620,
+      "sha256": "a4a0e27e9f7d6f5f45cc4a035e3e838f55694991ab38683da96c0cbc0625ae7d"
+    },
+    {
+      "path": "code/checks/finite_n_screening.py",
+      "bytes": 8578,
+      "sha256": "e040de69b0ef679a77434fd63baa8b4f0e94c586b6f796b5f1bb8fce3785cee3"
+    },
+    {
+      "path": "code/checks/full_support_witness.py",
+      "bytes": 2650,
+      "sha256": "ab501e9170c6b4f07f593e464b1d1439f717880a97ee156a1b7fedbfd26f90be"
+    },
+    {
+      "path": "code/checks/n2_phase_brackets.py",
+      "bytes": 723,
+      "sha256": "86cda46b7a30bc1b411529c6c31c80c6649f576ae912ce0639492327d3ed5454"
+    },
+    {
+      "path": "code/checks/n2_scalar.py",
+      "bytes": 1259,
+      "sha256": "a9479eb9ff29aa2f9903576be07e00bdd1bac7069b9c5a59d12b92d5c827ee29"
+    },
+    {
+      "path": "code/checks/n3_exact.py",
+      "bytes": 4439,
+      "sha256": "5af4704959491cbb5bbf883c74313b92508793038dd9301fa8cc9cc983c69a8c"
+    },
+    {
+      "path": "code/checks/n3_independent.py",
+      "bytes": 5484,
+      "sha256": "186e50a2df84e8bf360fe771c763125c894008e24c39cb57abc41ff09f789fa2"
+    },
+    {
+      "path": "code/checks/singleton_certificate.py",
+      "bytes": 1297,
+      "sha256": "c4e2f1e3506ba5c143f2cc11a57c5df2373029055c337544824c7711aba8b1bc"
+    },
+    {
+      "path": "code/checks/singleton_leakage_boundary.py",
+      "bytes": 3340,
+      "sha256": "6f5d552d32e0a83cda78c253f979497cddef933b8b3a6c9af05751b1b63e7bbe"
+    },
+    {
+      "path": "code/checks/size_law_robustness.py",
+      "bytes": 4916,
+      "sha256": "e2fe1b30916546b0e3eb81dc6199db262267e5fe2f98811118ca078f9972bd97"
+    },
+    {
+      "path": "code/checks/small_share_series.py",
+      "bytes": 1407,
+      "sha256": "6406a1db7c9c35915306e0a8255cc8a76a771ac07bd47d9b5972bbde0c6a515f"
+    },
+    {
+      "path": "code/make_figures.py",
+      "bytes": 8786,
+      "sha256": "888bcfa74bd6b7f947fc127ac03784d961794345559cbed9c728b7e427a1d69e"
+    },
+    {
+      "path": "code/numerical/audit_objective_tables.py",
+      "bytes": 7788,
+      "sha256": "37098e635b9ae46ea447ce6f4af21c75f3adf6a5178e01b2c5ccf6607d1c06ca"
+    },
+    {
+      "path": "code/numerical/compare_objectives.py",
+      "bytes": 14105,
+      "sha256": "54679770a9328be5f84bdf0f41d1a084f6bfb6e2acdc83eef769ac7bcae8bc77"
+    },
+    {
+      "path": "code/reproduce.py",
+      "bytes": 7890,
+      "sha256": "9c29da406e54cf5345acd9c62ef0a2772e4db17559544972f3763de803cd2ce1"
+    },
+    {
+      "path": "code/screening.py",
+      "bytes": 5236,
+      "sha256": "24e8ed511862fd6837ac20f938045934ff7726fd358aa7fec9c8789a3161492d"
+    },
+    {
+      "path": "code/verify_values.py",
+      "bytes": 2119,
+      "sha256": "86eb982ee5c1da694fa8e7c1279ff696f932e2656a54a5807566a8bd84c827f2"
+    },
+    {
+      "path": "data/README.md",
+      "bytes": 2591,
+      "sha256": "29294d0664ced1faf6073385acf2a030271c845e464872423dbc82dec68d35fb"
+    },
+    {
+      "path": "data/objective_comparison/cutoffs.csv",
+      "bytes": 11965,
+      "sha256": "a9e649fa6bde43697e0abe1a4a4345d5e18a5e28bea36d6f7e2b72eb5dd834c3"
+    },
+    {
+      "path": "data/objective_comparison/grid.csv",
+      "bytes": 115198,
+      "sha256": "168b06850336d5d5ce1e7ab1748f827d2d4d64ca8c20012b0f5f3c29aece3616"
+    },
+    {
+      "path": "data/objective_comparison/results.json",
+      "bytes": 7407,
+      "sha256": "682114cf4f69dbbeb87bcf339592398f67b5a269c6b6a5b1e19cd06d5d8c525d"
+    },
+    {
+      "path": "data/objective_comparison/sampling.csv",
+      "bytes": 1826,
+      "sha256": "d1fd12e3f64b343f27ddf31ef174e144391d927a5f8b978bedf15ce11a5520c5"
+    },
+    {
+      "path": "data/reference/finite_n_screening.json",
+      "bytes": 2186,
+      "sha256": "90bc1eb32df9f7c284b7144aec14f21e83d41595a94f85a8f23fe39c14e90795"
+    },
+    {
+      "path": "data/reference/n2_scalar.json",
+      "bytes": 1568,
+      "sha256": "a7a967bcbf9c8a5ec50a24c6cb0addffef41ee4929da1afccbe5ba2658913c69"
+    },
+    {
+      "path": "data/reference/n3_exact.json",
+      "bytes": 10850,
+      "sha256": "b4443f54cc38ace6d65f47f246efa3ea9f34921e452e255fd781afd43b9b46bd"
+    },
+    {
+      "path": "data/reference/objective_table_audit.json",
+      "bytes": 2688,
+      "sha256": "f6155f407fd04bdf6762185511f188b67b16ddb824b5bf1208b82452a7ced500"
+    },
+    {
+      "path": "data/reference/singleton_leakage_boundary.json",
+      "bytes": 4576,
+      "sha256": "1519bea9423838c2a82de93e3b8b39149102955c2c9b96dd8e8ab314395a0273"
+    },
+    {
+      "path": "data/reference/size_law_robustness.json",
+      "bytes": 8790,
+      "sha256": "4ee83ad22ecad33b14b4cc596b44b06acc8aa9accee47ad448ac0c6fd77923ac"
+    },
+    {
+      "path": "figures/README.md",
+      "bytes": 2917,
+      "sha256": "e2d9f81ddede39a7da729e4fa6cf9e7a16c201d4ea1c3ca962a0fdb65710c430"
+    },
+    {
+      "path": "figures/crossover_values.csv",
+      "bytes": 668,
+      "sha256": "df3cd83b3eeafca32eee36302e9aa9f041e65435c4372394ce503f88ee4f9b60"
+    },
+    {
+      "path": "figures/entrant_count_comparison.csv",
+      "bytes": 514,
+      "sha256": "fc5d377948b015383895e1aca5dcea21982f2e08be1a5abbcb63d268fd22505f"
+    },
+    {
+      "path": "figures/entrant_count_comparison.pdf",
+      "bytes": 42941,
+      "sha256": "7b9e5b845bbef4038c8d60602de203e2055d2c7140a52d84acce21bb47f26828"
+    },
+    {
+      "path": "figures/entrant_count_comparison.png",
+      "bytes": 81578,
+      "sha256": "e6ca4bba82dd5cc06ae92e3ae9e4446bc4377556f5f86e51404683a8a0949c4d"
+    },
+    {
+      "path": "figures/financing_policies.csv",
+      "bytes": 40030,
+      "sha256": "6416ebfa476823587215f4ec8418db6820029ba5ab4a8d39e899d8e5240347e2"
+    },
+    {
+      "path": "figures/financing_policy_values.csv",
+      "bytes": 14691,
+      "sha256": "53057ac450461b477f23c21d1167a55d96211393260ea0d827441fe1087ae278"
+    },
+    {
+      "path": "figures/financing_switch.pdf",
+      "bytes": 22574,
+      "sha256": "723eaeb02494d4b17e2b332f138649767e1951dd1d70dd4b4fc7a7dd5337b424"
+    },
+    {
+      "path": "figures/financing_switch.png",
+      "bytes": 100211,
+      "sha256": "06fdf610597d3e88fd7294bed543ada2a5883581401ba457ba96ad95c440403d"
+    },
+    {
+      "path": "figures/scalar_values.json",
+      "bytes": 235,
+      "sha256": "005639462d39c8aef8ae522dbf00ef17c2aa2df1e4edf67e5cb82dadba38e6f9"
+    },
+    {
+      "path": "figures/screening_exponential.csv",
+      "bytes": 100557,
+      "sha256": "6b36b3940076d944d33f6d08414a4ba69b1365aacb4485adb444fd946bdc7ad9"
+    },
+    {
+      "path": "figures/screening_exponential.pdf",
+      "bytes": 20547,
+      "sha256": "a61539f9ecf185e5cf835ee783f610187cc289be681178dc78347a0acc556e93"
+    },
+    {
+      "path": "figures/screening_exponential.png",
+      "bytes": 109738,
+      "sha256": "8551f460c02534afdf7e1fa7c61374b520898e53053415423e5de0645e9359da"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 46,
+      "sha256": "01a4bf437c4d987425f983fc12722355616bcc6734a7577f247973a858ffc3eb"
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "status": "PASS",
+  "arithmetic": "Exact Fraction arithmetic",
+  "scope": "Arithmetic checks for the size-law comparison; the article supplies the proof.",
+  "check_count": 44,
+  "checks": [
+    {
+      "name": "max_variance_from_support_and_mean",
+      "left": "1/100",
+      "relation": "=",
+      "right": "1/100",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "support_lower_endpoint_gross_max",
+      "left": "109/100",
+      "relation": "=",
+      "right": "109/100",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "normalized_gross_max",
+      "left": "109/90",
+      "relation": "=",
+      "right": "109/90",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "positive_option_threshold",
+      "left": "0",
+      "relation": "=",
+      "right": "0",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "singleton_attainment",
+      "left": "157/300",
+      "relation": "=",
+      "right": "157/300",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "singleton_strict_positive",
+      "left": "157/300",
+      "relation": ">",
+      "right": "0",
+      "difference": "157/300",
+      "difference_display": 0.5233333333333333
+    },
+    {
+      "name": "no_funding_pairs_fail_low",
+      "left": "109/90",
+      "relation": "<",
+      "right": "14/5",
+      "difference": "-143/90",
+      "difference_display": -1.5888888888888888
+    },
+    {
+      "name": "no_funding_pairs_fail_high",
+      "left": "109/90",
+      "relation": "<",
+      "right": "10",
+      "difference": "-791/90",
+      "difference_display": -8.78888888888889
+    },
+    {
+      "name": "low_pairs_excluded_t_le_0.7",
+      "left": "12419/5100",
+      "relation": "<",
+      "right": "63/25",
+      "difference": "-433/5100",
+      "difference_display": -0.08490196078431372
+    },
+    {
+      "name": "low_triples_excluded_t_le_0.7",
+      "left": "5283/1700",
+      "relation": "<",
+      "right": "252/25",
+      "difference": "-11853/1700",
+      "difference_display": -6.972352941176471
+    },
+    {
+      "name": "low_exhibit_minimum_fee",
+      "left": "316/225",
+      "relation": "=",
+      "right": "316/225",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "low_exhibit_singleton_gross",
+      "left": "67/100",
+      "relation": "=",
+      "right": "67/100",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "low_exhibit_singleton_succeeds",
+      "left": "67/100",
+      "relation": ">",
+      "right": "0",
+      "difference": "67/100",
+      "difference_display": 0.67
+    },
+    {
+      "name": "low_exhibit_pairs_succeed",
+      "left": "3131/900",
+      "relation": ">",
+      "right": "77/25",
+      "difference": "359/900",
+      "difference_display": 0.3988888888888889
+    },
+    {
+      "name": "low_exhibit_triples_fail",
+      "left": "1607/300",
+      "relation": "<",
+      "right": "252/25",
+      "difference": "-1417/300",
+      "difference_display": -4.723333333333334
+    },
+    {
+      "name": "low_exhibit_success",
+      "left": "12/25",
+      "relation": "=",
+      "right": "12/25",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "low_exhibit_beats_singleton",
+      "left": "12/25",
+      "relation": ">",
+      "right": "4/9",
+      "difference": "8/225",
+      "difference_display": 0.035555555555555556
+    },
+    {
+      "name": "high_pairs_excluded_t_le_0.83",
+      "left": "1482673/311100",
+      "relation": "<",
+      "right": "9",
+      "difference": "-1317227/311100",
+      "difference_display": -4.234095146255223
+    },
+    {
+      "name": "high_triples_excluded_t_le_0.83",
+      "left": "34241/5185",
+      "relation": "<",
+      "right": "36",
+      "difference": "-152419/5185",
+      "difference_display": -29.396142719382834
+    },
+    {
+      "name": "high_anyentry_below_optimum",
+      "left": "428213/1000000",
+      "relation": "<",
+      "right": "4/9",
+      "difference": "-146083/9000000",
+      "difference_display": -0.016231444444444444
+    },
+    {
+      "name": "high_anyentry_below_regret_bound",
+      "left": "428213/1000000",
+      "relation": "<",
+      "right": "441/1000",
+      "difference": "-12787/1000000",
+      "difference_display": -0.012787
+    },
+    {
+      "name": "singleton_success_maximum",
+      "left": "4/9",
+      "relation": "=",
+      "right": "4/9",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "degenerate_no_funding_fee",
+      "left": "8/27",
+      "relation": "=",
+      "right": "8/27",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "degenerate_high_funded_fee",
+      "left": "8/15",
+      "relation": "=",
+      "right": "8/15",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "degenerate_low_funded_fee_bound",
+      "left": "343/510",
+      "relation": "=",
+      "right": "343/510",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "degenerate_fee_drop_identity",
+      "left": "71/510",
+      "relation": "=",
+      "right": "71/510",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "uniform_no_funding_fee",
+      "left": "199/675",
+      "relation": "=",
+      "right": "199/675",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "uniform_high_funded_fee",
+      "left": "199/375",
+      "relation": "=",
+      "right": "199/375",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "uniform_low_funded_fee_bound",
+      "left": "10241/15300",
+      "relation": "=",
+      "right": "10241/15300",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "uniform_fee_drop_identity",
+      "left": "10609/76500",
+      "relation": "=",
+      "right": "10609/76500",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "max_variance_no_funding_fee",
+      "left": "197/675",
+      "relation": "=",
+      "right": "197/675",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "max_variance_high_funded_fee",
+      "left": "197/375",
+      "relation": "=",
+      "right": "197/375",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "max_variance_low_funded_fee_bound",
+      "left": "1127/1700",
+      "relation": "=",
+      "right": "1127/1700",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "max_variance_fee_drop_identity",
+      "left": "3509/25500",
+      "relation": "=",
+      "right": "3509/25500",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "uniform_no_funding_recovery",
+      "left": "199/675",
+      "relation": "=",
+      "right": "199/675",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "uniform_high_funding_recovery",
+      "left": "199/375",
+      "relation": "=",
+      "right": "199/375",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "uniform_low_fee_bound_recovery",
+      "left": "10241/15300",
+      "relation": "=",
+      "right": "10241/15300",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "uniform_exhibit_recovery",
+      "left": "956/675",
+      "relation": "=",
+      "right": "956/675",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "uniform_drop_bound_recovery",
+      "left": "10609/76500",
+      "relation": "=",
+      "right": "10609/76500",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "uniform_class_fee_drop_bound",
+      "left": "3509/25500",
+      "relation": "=",
+      "right": "3509/25500",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "fee_drop_is_positive",
+      "left": "3509/25500",
+      "relation": ">",
+      "right": "0",
+      "difference": "3509/25500",
+      "difference_display": 0.1376078431372549
+    },
+    {
+      "name": "low_leakage_regret",
+      "left": "8/225",
+      "relation": "=",
+      "right": "8/225",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "retained_low_threshold_singleton_bound",
+      "left": "441/1000",
+      "relation": "=",
+      "right": "441/1000",
+      "difference": "0",
+      "difference_display": 0.0
+    },
+    {
+      "name": "high_leakage_regret",
+      "left": "31/9000",
+      "relation": "=",
+      "right": "31/9000",
+      "difference": "0",
+      "difference_display": 0.0
+    }
+  ]
+}
