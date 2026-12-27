@@ -23,11 +23,11 @@ The checker reads table decimals as exact fractions. It uses only the
 standard library and does not import the policy solver. One separate
 regression test calls that solver to check its rounding convention.
 
-| File in `figures/` | Scope |
-|---|---|
-| `crossover_values.csv` | Six positive financing shares. The true switch lies within $10^{-15}$ of the listed leakage and $5\cdot10^{-15}$ of the listed cutoff. |
-| `financing_policies.csv` | At each of 964 listed inputs, no cutoff in $[0,1]$ improves success by $10^{-24}$ or more over the stored cutoff. |
-| `financing_policy_values.csv` | At each of 301 inputs, the stored interior candidate is within $10^{-24}$ of the best pair expression. The checker separately evaluates the fixed cutoff $1/2$. |
+The checks cover three tables in `figures/`.
+
+- [`crossover_values.csv`](figures/crossover_values.csv) covers six positive financing shares. The true switch lies within $10^{-15}$ of the listed leakage and $5\cdot10^{-15}$ of the listed cutoff.
+- [`financing_policies.csv`](figures/financing_policies.csv) covers 964 listed inputs. At each one, no cutoff in $[0,1]$ improves success by $10^{-24}$ or more over the stored cutoff.
+- [`financing_policy_values.csv`](figures/financing_policy_values.csv) covers 301 inputs. At each one, the stored interior candidate is within $10^{-24}$ of the best pair expression. The checker separately evaluates the fixed cutoff $1/2$.
 
 Displayed probabilities, fees and retention losses are checked to absolute
 error below $10^{-15}$ at the recorded cutoffs. The smaller $10^{-24}$ bound
@@ -48,10 +48,26 @@ $$
 \end{aligned}
 $$
 
-Here $f$ is the fee and $u_+=\max(0,u)$. Clipping the shortfall at $1-t$ gives
-$S_L(t)=\max(A(t),B_L(t))$. A cutoff of one gives zero success, including
+Here $f$ is the fee and $u_+=\max(0,u)$. A single entrant always succeeds
+in this example. Two bidders enter with probability $(1-t)^2$. Of **all**
+auctions, the share with two entrants that fail is $g^2$, where
+$g=\min(1-t,(L-h(t))_+)$. Thus the probability of success is
+
+$$
+S_L(t)=\underbrace{2t(1-t)}_{\text{one entrant}}
+       +\underbrace{(1-t)^2-g^2}_{\text{two entrants who succeed}}
+       =\max(A(t),B_L(t)).
+$$
+
+In particular, $B_L$ is a candidate for **total** success. The pair
+contribution alone is $S_L-A$. At the full-financing switch the high
+cutoff is about 0.70639, so the singleton contribution is about 0.4148.
+Subtracting it from 0.5 gives the 0.0852 pair contribution in the README.
+At a cutoff of 0.5 the singleton term alone reaches 0.5.
+
+A cutoff of one gives zero success, including
 the limiting case $q=1$. The singleton term $A$ peaks at $1/2$ with value
-$1/2$. The pair expression $B$ can exceed that value only for
+$1/2$. The candidate $B$ can exceed that value only for
 $t<r=1/\sqrt{2}$. On this interval it does so precisely when
 
 $$

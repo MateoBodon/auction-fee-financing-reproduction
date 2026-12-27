@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "auction-fee-financing-reproduction",
-  "version": "1.1.0-rc.1",
+  "version": "1.1.0-rc.2",
   "files": [
     {
       "path": ".gitignore",
@@ -11,7 +11,7 @@
     {
       "path": "CITATION.cff",
       "bytes": 993,
-      "sha256": "ef55d484689e261cfe0f0428b19fb66accecc4e7da5c37704abb4747b0d4722d"
+      "sha256": "b20bafae246e4ab578ce02a23b455778f0c2b853dd66deb8e8207d85043ea05a"
     },
     {
       "path": "LICENSE",
@@ -20,18 +20,18 @@
     },
     {
       "path": "N2_CERTIFICATE.md",
-      "bytes": 6510,
-      "sha256": "01158c9fd1618f0d575f941999d2731e6bf807712b54ba37d8040118aa5b5a58"
+      "bytes": 7285,
+      "sha256": "c17b1f3542eb007ee9a0b9ec745c4774ed663a9f798636e0a8959f7d07c4d74a"
     },
     {
       "path": "README.md",
-      "bytes": 3052,
-      "sha256": "9118fdd114a2ac3f9abefca3c999dce07d98593f1d0bfc1578aa93ed44cb8931"
+      "bytes": 3713,
+      "sha256": "f92e9add39772bec2f16c08ecc6ffbfa794579403915e406c798fbbee2b526b4"
     },
     {
       "path": "REPRODUCE.md",
-      "bytes": 4114,
-      "sha256": "945ce2f958b8d7cf90e232ec7f13ac06a09879f19e27607f1762b96d97a377a1"
+      "bytes": 5878,
+      "sha256": "98e58a4798075b519c5ab4f76c66f3faa63930198399230477b50089e7553457"
     },
     {
       "path": "RIGHTS.md",
@@ -125,8 +125,8 @@
     },
     {
       "path": "code/reproduce.py",
-      "bytes": 7937,
-      "sha256": "9fbc2da099c3806fb15bdfe11528ef713b67b643342f7ac51c6c64101bc62089"
+      "bytes": 12849,
+      "sha256": "0d7b2f12abef2528fcbfc73158d1d1b4be913a3b14386f3c6016f58b28513cae"
     },
     {
       "path": "code/screening.py",
@@ -267,6 +267,11 @@
       "path": "requirements.txt",
       "bytes": 46,
       "sha256": "01a4bf437c4d987425f983fc12722355616bcc6734a7577f247973a858ffc3eb"
+    },
+    {
+      "path": "tests/test_receipt.py",
+      "bytes": 5155,
+      "sha256": "35b2408f73ef86d202936852056c49ec303e72469d0f3147c52ff67d059e4a50"
     }
   ]
 }
