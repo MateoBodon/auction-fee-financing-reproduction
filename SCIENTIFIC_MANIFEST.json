@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "auction-fee-financing-reproduction",
-  "version": "1.0.0",
+  "version": "1.1.0-rc.1",
   "files": [
     {
       "path": ".gitignore",
@@ -10,8 +10,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 838,
-      "sha256": "5d5a58d06435a4ad0a9f91faecd5124d19e3e4fc127f9fe8d4c9342d1bd4b35a"
+      "bytes": 993,
+      "sha256": "ef55d484689e261cfe0f0428b19fb66accecc4e7da5c37704abb4747b0d4722d"
     },
     {
       "path": "LICENSE",
@@ -19,14 +19,19 @@
       "sha256": "9cdd78ca82546fcffcb90f40afbc03e5766197f1c6484e9eb8471e19e6123aad"
     },
     {
+      "path": "N2_CERTIFICATE.md",
+      "bytes": 6510,
+      "sha256": "01158c9fd1618f0d575f941999d2731e6bf807712b54ba37d8040118aa5b5a58"
+    },
+    {
       "path": "README.md",
-      "bytes": 2362,
-      "sha256": "69bfb6b53bdd1687e75de0ddffd29695ba02b0b5fbde35f699f8d0034354357e"
+      "bytes": 3052,
+      "sha256": "9118fdd114a2ac3f9abefca3c999dce07d98593f1d0bfc1578aa93ed44cb8931"
     },
     {
       "path": "REPRODUCE.md",
-      "bytes": 3086,
-      "sha256": "d6d42723be6a910f0f59557b168260e02987a9d03a0748cf5e23f26be550062e"
+      "bytes": 4114,
+      "sha256": "945ce2f958b8d7cf90e232ec7f13ac06a09879f19e27607f1762b96d97a377a1"
     },
     {
       "path": "RIGHTS.md",
@@ -47,6 +52,11 @@
       "path": "code/checks/full_support_witness.py",
       "bytes": 2650,
       "sha256": "ab501e9170c6b4f07f593e464b1d1439f717880a97ee156a1b7fedbfd26f90be"
+    },
+    {
+      "path": "code/checks/n2_global.py",
+      "bytes": 5212,
+      "sha256": "2d7cb5e0c3f143ba76c67728d561b6886a45a14fd4ebfe89e86f0e4410405bcb"
     },
     {
       "path": "code/checks/n2_phase_brackets.py",
@@ -89,6 +99,11 @@
       "sha256": "6406a1db7c9c35915306e0a8255cc8a76a771ac07bd47d9b5972bbde0c6a515f"
     },
     {
+      "path": "code/checks/test_n2_global.py",
+      "bytes": 4152,
+      "sha256": "097c91fdf3bf49eb544aa3dd7cc704c6a08ea3a8c4d890fb795a5ab540c8902f"
+    },
+    {
       "path": "code/make_figures.py",
       "bytes": 8786,
       "sha256": "888bcfa74bd6b7f947fc127ac03784d961794345559cbed9c728b7e427a1d69e"
@@ -104,9 +119,14 @@
       "sha256": "54679770a9328be5f84bdf0f41d1a084f6bfb6e2acdc83eef769ac7bcae8bc77"
     },
     {
+      "path": "code/preview.py",
+      "bytes": 6007,
+      "sha256": "da636335b18b79c73a6f6eac104fcfdb4aa894f0d7410f7e4423879e05238ba2"
+    },
+    {
       "path": "code/reproduce.py",
-      "bytes": 7890,
-      "sha256": "9c29da406e54cf5345acd9c62ef0a2772e4db17559544972f3763de803cd2ce1"
+      "bytes": 7937,
+      "sha256": "9fbc2da099c3806fb15bdfe11528ef713b67b643342f7ac51c6c64101bc62089"
     },
     {
       "path": "code/screening.py",
@@ -174,9 +194,14 @@
       "sha256": "4ee83ad22ecad33b14b4cc596b44b06acc8aa9accee47ad448ac0c6fd77923ac"
     },
     {
+      "path": "docs/fee-switch.svg",
+      "bytes": 4916,
+      "sha256": "55197d16494621e45454217a7077cd5b92336ca26a33af0f0dd95b872857a679"
+    },
+    {
       "path": "figures/README.md",
-      "bytes": 2917,
-      "sha256": "e2d9f81ddede39a7da729e4fa6cf9e7a16c201d4ea1c3ca962a0fdb65710c430"
+      "bytes": 3310,
+      "sha256": "94fa180b60de1136b32a074ade6fcfe02e0989228784c1f9662021a84da2262c"
     },
     {
       "path": "figures/crossover_values.csv",

@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 STANDARD = [
     ("n2_scalar", "n2_scalar.py"),
     ("n2_global_brackets", "n2_phase_brackets.py"),
+    ("n2_global_certificate", "n2_global.py"),
     ("small_share_series", "small_share_series.py"),
     ("full_support_witness", "full_support_witness.py"),
     ("original_n3", "n3_exact.py"),
