@@ -20,18 +20,18 @@
     },
     {
       "path": "N2_CERTIFICATE.md",
-      "bytes": 7285,
-      "sha256": "c17b1f3542eb007ee9a0b9ec745c4774ed663a9f798636e0a8959f7d07c4d74a"
+      "bytes": 8507,
+      "sha256": "18b14e26f41e11a767328ca996b79a6b56953f8cd8d64f399928fd4e7339b82d"
     },
     {
       "path": "README.md",
-      "bytes": 3685,
-      "sha256": "e95bb46343d691f60895d7ce0c4eaf0431c9d28467c437759559d32ff9e50b44"
+      "bytes": 3693,
+      "sha256": "7e8681950c4e4739f4c4d956fe3ce7bb65bc9b085e174170996b07e1587bc191"
     },
     {
       "path": "REPRODUCE.md",
-      "bytes": 5878,
-      "sha256": "98e58a4798075b519c5ab4f76c66f3faa63930198399230477b50089e7553457"
+      "bytes": 7205,
+      "sha256": "a3bc52bae50bc127a86fefa0d2332f69b2f7f485762ac3d46f041eb3d0e00eed"
     },
     {
       "path": "RIGHTS.md",
@@ -140,8 +140,8 @@
     },
     {
       "path": "data/README.md",
-      "bytes": 2591,
-      "sha256": "29294d0664ced1faf6073385acf2a030271c845e464872423dbc82dec68d35fb"
+      "bytes": 4513,
+      "sha256": "a828325ea8e97636a56d4b5bda8ffd87bcc6f425f6fb0b85c95907c4429e004e"
     },
     {
       "path": "data/objective_comparison/cutoffs.csv",
@@ -200,8 +200,8 @@
     },
     {
       "path": "figures/README.md",
-      "bytes": 3310,
-      "sha256": "94fa180b60de1136b32a074ade6fcfe02e0989228784c1f9662021a84da2262c"
+      "bytes": 4899,
+      "sha256": "c4f910cb701e7d2a7a9d021ba8108b1e23eb76164f0c0bd60debe725392dcc9f"
     },
     {
       "path": "figures/crossover_values.csv",

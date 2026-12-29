@@ -1,11 +1,15 @@
-# Reproduction instructions
+<a name="reproduction-instructions"></a>
 
-When Entry Fees Finance Auction Losses
+# Reproducing the auction calculations
 
-Run every command below from the repository root with Python 3.12. The model
-parameters are specified in the programs and the figure and data guides.
-No external dataset is downloaded. Omit Python’s `-O` option. The checks
-intentionally use assertions.
+To check the fee switch, run the original policy calculations and
+the independent cutoff bound. Both work offline with Python 3.12
+and its standard library. Only the article plots and the separate
+ten-bidder comparison need extra packages.
+
+Use the repository root for every command. Leave assertions on
+(omit `-O` and unset `PYTHONOPTIMIZE`). Run one copy of the program
+at a time in each checkout.
 
 ## Standard checks
 
@@ -13,114 +17,159 @@ intentionally use assertions.
 python3 code/reproduce.py
 ```
 
-The runner verifies the manifest, executes twelve programs, compares five
-scientific result payloads exactly, and rechecks that the supplied files are
-unchanged. It writes a receipt and program outputs under `work/reproduction/`.
-A failure stops the run and identifies the output to inspect.
+Open `work/reproduction/n2_global_brackets.stdout.txt` for the
+full-financing cutoff, leakage and fee intervals. The switch lies
+near leakage 4.13720. The separate `n2_global_certificate.stdout.txt`
+in the same directory reports the bounds for all six shares, the
+stored policies and the fixed-cutoff comparisons.
 
-Use one run per checkout at a time. Check the exit status first.
-For a valid invocation, the runner replaces the old receipt with
-an incomplete one before it reads the manifest. A successful run ends
-with `status` set to `passed` and `all_requested_checks_passed` set to
-`true`. Inspect the checks listed there to see which options ran.
-Running the separate chart preview leaves that receipt alone.
+The runner executes 12 programs. It compares the scientific values
+of [five reference calculations](data/README.md#reference-calculations)
+exactly, excluding provenance hashes from those value comparisons.
+The [manifest](SCIENTIFIC_MANIFEST.json) covers the complete files.
 
-Each run uses a fresh copy of the verified inputs. The runner checks
-new outputs there before moving them into the work directory. Files
-from other runs can remain there. Use the receipt to tell what was
-rebuilt. A failed run can leave a mixture of files, so only use
-outputs from a successful run. Use a trusted Python interpreter and
-the stated dependencies. Checks assume that the programs execute as
-written.
+### From a result to its calculation
 
-The runner checks the file names against a fixed list digest, verifies
-the size and SHA-256 of each input and compares the manifest bytes before
-and after execution. This detects internal disagreement. It cannot
-authenticate a substitute copy of both the runner and its inputs.
+- **Two bidders.** [Scalar calculations](code/checks/n2_scalar.py)
+  evaluate the switch. [Rational brackets](code/checks/n2_phase_brackets.py)
+  isolate the full-financing solution. The
+  [independent bound](code/checks/n2_global.py) tests all cutoffs
+  at each supplied input. The [derivation](N2_CERTIFICATE.md)
+  explains why a rounded switch may favor one of the two fees.
+- **Financing assumptions.** The [small-share expansion](code/checks/small_share_series.py)
+  checks the loss from retaining a policy when little revenue can
+  cover losses. The [full-support example](code/checks/full_support_witness.py)
+  checks the inequalities for one fixed distributional construction.
+- **Three bidders.** The [exact calculation](code/checks/n3_exact.py)
+  and [independent check](code/checks/n3_independent.py) verify
+  the two leakage examples. The [reported values](code/verify_values.py)
+  include the outcome classifications at the support endpoints.
+- **Other bidder counts.** The [screening calculation](code/screening.py)
+  solves for the optimal nonentry probability. The
+  [finite-bidder checks](code/checks/finite_n_screening.py) include
+  special cases with known solutions. A [separate bound](code/checks/singleton_certificate.py)
+  gives a sufficient condition for the single-entrant policy.
+- **Limits of the examples.** The
+  [size-distribution checks](code/checks/size_law_robustness.py)
+  and [single-entrant leakage example](code/checks/singleton_leakage_boundary.py)
+  examine assumptions behind the comparisons.
 
-| Article result | Program in `code/` |
-|---|---|
-| Two-bidder financing switch and global branch comparison | `checks/n2_scalar.py`, `checks/n2_phase_brackets.py` |
-| Continuous-cutoff bounds for the Figure 2 tables | `checks/n2_global.py` |
-| Small-financing policy loss | `checks/small_share_series.py` |
-| Full-support comparison | `checks/full_support_witness.py` |
-| Three-bidder examples | `checks/n3_exact.py`, `checks/n3_independent.py` |
-| Finite-bidder singleton guarantee | `checks/singleton_certificate.py` |
-| Global screening monotonicity and closed forms | `checks/finite_n_screening.py`, `screening.py` |
-| Size-law robustness and singleton-leakage boundary | `checks/size_law_robustness.py`, `checks/singleton_leakage_boundary.py` |
-| Reported scalar values and plotted support events | `verify_values.py` |
+To challenge the cutoff check itself, run the
+[boundary tests](code/checks/test_n2_global.py).
 
-The [Figure 2 certificate](N2_CERTIFICATE.md) gives the proof, tolerances,
-rounding caveat and optional negative controls. Run the latter separately
-with `python3 code/checks/test_n2_global.py -v`.
+```sh
+python3 \
+  code/checks/test_n2_global.py -v
+```
 
-## Checking a failed rerun
+One test supplies a cutoff with a correctly computed fee and
+success probability. A nearby cutoff does better. The checker
+must reject the row even though its arithmetic is consistent.
 
-Run `python3 tests/test_receipt.py -v` to exercise the command in
-temporary copies. Each starts with a previous success. Changing an
-input, emptying the manifest, duplicating a name, substituting a
-different version, disabling assertions or failing the first program
-must give a nonzero exit status and an incomplete receipt. Separate
-tests simulate a successful exit with missing outputs. They leave
-old files in place and check that the rerun fails anyway.
+<a name="rebuild-the-readme-chart-and-explore-the-switch"></a>
 
-## Rebuild the README chart and explore the switch
+## Compare the financing shares offline
 
 ```sh
 python3 code/preview.py
 ```
 
-The [preview program](code/preview.py) runs the cutoff certificate, joins
-the full-financing fee samples up to the high switch limit, and draws the
-lower plateau separately. It compares the rebuilt SVG byte for byte with
-[the supplied chart](docs/fee-switch.svg). Open
-`work/reproduction/financing.html` in a browser to compare singleton and
-pair contributions for all six shares. Keep `fee-switch.svg` beside it.
-The chart connects samples for illustration. The proof supplies the
-bounds at the CSV inputs.
+Open `work/reproduction/financing.html` in a browser and keep
+`fee-switch.svg` beside it. Expand a financing share to see what
+fraction of auctions succeed with each entrant count at the tie.
+Keeping the high fee until leakage 6 costs exactly the share of
+auctions that succeeded with two entrants at the switch.
 
-The preview uses only the standard library and works offline. It writes
-under `work/reproduction/` and leaves the original figures untouched.
+The [preview](code/preview.py) reruns the cutoff check and compares
+the rebuilt SVG with the [supplied chart](docs/fee-switch.svg)
+byte for byte. It joins full-financing samples up to the higher
+switch fee and draws the low fee separately. The [article figure](figures/README.md#figure-2-financing)
+uses different drawing points. The preview writes its own files
+and leaves the main run’s receipt unchanged.
 
 ## Regenerate the original figures
 
-Create an isolated environment and install the pinned dependencies:
+Create a separate environment using the [pinned packages](requirements.txt).
+Installation may need network access. The calculations run offline.
 
 ```sh
 python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
-.venv/bin/python code/reproduce.py --plot-python .venv/bin/python
+py=.venv/bin/python
+"$py" -m pip install \
+  -r requirements.txt
+"$py" code/reproduce.py \
+  --plot-python "$py"
 ```
 
-Installation may require network access; reproduction does not. The final
-command also runs the standard checks. It regenerates three vector PDFs and
-PNG previews in `work/reproduction/figure_rebuild/figures/`. The runner
-checks their names and file headers, records the six hashes and compares all
-six CSV/JSON coordinate files byte for byte with the supplied values.
-Figure 1 uses `screening.py`; Figures 2 and 3 use `auction.py`.
-`make_figures.py` draws all three. See [figures/README.md](figures/README.md)
-for the correspondence between files, parameters and panels.
+This repeats the standard checks and rebuilds the three figures in
+`work/reproduction/figure_rebuild/figures/`. The
+[plotting program](code/make_figures.py) uses
+[the screening solver](code/screening.py) for Figure 1 and
+[the auction policies](code/auction.py) for Figures 2 and 3.
+
+Compare the [panels and parameters](figures/README.md) with the
+six CSV and JSON files. The runner requires those coordinates and
+model values to match byte for byte. It checks the PDF and PNG
+names and headers and records the six image hashes. Different
+plotting environments can produce different image bytes.
 
 ## Objective comparison
 
-The supplied tables compare the printed and integrated objectives for a fixed
-model design. To check the held tables and four independent inventory
-integrals without repeating the entire grid:
+The [ten-bidder comparison](data/README.md) has its own fee grid
+and entry rule. For a quick check of the supplied tables, use
+the environment above.
 
 ```sh
-.venv/bin/python code/reproduce.py --audit-numerical-python .venv/bin/python
+py=.venv/bin/python
+"$py" code/reproduce.py \
+  --audit-numerical-python "$py"
 ```
 
-The optional full replay evaluates the fixed 505-cell grid and the seeded
-common-draw sampling exercise. It is substantially more costly and is not
-needed to regenerate the figures or run the standard checks:
+This checks the stored results and independently integrates four
+cases, including both fees at leakage 0.1 discussed in the guide.
+Read `work/reproduction/objective_audit/objective_table_audit.json`
+for the differences. The audit uses the supplied sampling rows.
+
+To generate the model draws again and evaluate all 505 cells,
+run the more expensive replay.
 
 ```sh
-.venv/bin/python code/reproduce.py --numerical-python .venv/bin/python
+py=.venv/bin/python
+"$py" code/reproduce.py \
+  --numerical-python "$py"
 ```
 
-The runner checks for a fresh audit of the four integrals and the expected
-row counts in both numerical modes. The full replay compares parameters and sampling design exactly, then compares the
-three generated CSV tables with an absolute tolerance of `1e-10` per numeric
-entry. Read [data/README.md](data/README.md) for scope and file meanings. These
-finite checks do not establish continuous-policy optima or empirical effects.
+Both modes require a fresh audit with the expected table sizes
+and four independent integrals. Full replay also checks parameters
+and sampling design exactly. It compares the three regenerated CSV
+tables in `work/reproduction/objective_comparison/` with an absolute
+tolerance of `1e-10` per numeric entry.
+
+## Checking a failed rerun
+
+Check the exit status before using an output. For a successful
+run, `work/reproduction/receipt.json` must show `status` as `passed`
+and `all_requested_checks_passed` as `true`. Inspect `checks` and
+the requested options to see which files this run rebuilt. If a
+program fails, open its `.stderr.txt` log in the same directory.
+
+After parsing a valid command, the runner marks the receipt
+incomplete before reading the manifest. It checks the list of
+filenames against a fixed digest, checks sizes and SHA-256 hashes,
+then runs the programs in a fresh copy. It rechecks the files and
+manifest before moving results into place. A failure can leave old
+and new files together. Only use results covered by a successful
+run. These checks assume a trusted interpreter, runner and dependencies.
+They cannot authenticate a replacement of both code and inputs.
+
+```sh
+python3 tests/test_receipt.py -v
+```
+
+The [receipt tests](tests/test_receipt.py) start with a previous
+success in a temporary copy. They check for a nonzero exit and an
+incomplete receipt after a changed input, empty or duplicated
+manifest entries, a wrong version, disabled assertions or a program
+failure. They also leave old files in place while a program exits
+successfully without producing the new figures or numerical results.
+The runner must reject the stale files.
