@@ -68,7 +68,7 @@ $$
 C(t)=h(t)+\sqrt{1/2-t^2}.
 $$
 
-The switch therefore occurs at the maximum $L_*$ of $C$ on $[0,r]$.
+The switch therefore occurs at the maximum $`L_*`$ of $C$ on $[0,r]$.
 For $q>0$, the derivative $h'(t)=2/(1-qt)^2-1$ exceeds one for $t>0$.
 The slope lost to the square root, $t/\sqrt{1/2-t^2}$, stays at or
 below one through $t=1/2$, then tends to infinity near $r$. Every
@@ -97,14 +97,14 @@ P_v(t)={}&aD^2-2Lt+2t^2\\
 $$
 
 Its second derivative is $4+2q^2a+12q^2Lt+24q^2t^2$, at least
-four on $[0,1]$ whenever $a\ge 0$. At $v=1/2$ and $L=L_*$ this
-condition holds because $L_*\ge C(1/2)\ge 1$. On $[0,r]$ we have
-$h(t)\le C(t)\le L_*$. Thus the polynomial is nonnegative there
+four on $[0,1]$ whenever $a\ge 0$. At $v=1/2$ and $`L=L_*`$ this
+condition holds because $`L_*\ge C(1/2)\ge 1`$. On $[0,r]$ we have
+$`h(t)\le C(t)\le L_*`$. Thus the polynomial is nonnegative there
 and vanishes precisely at the maximizers of $C$. Strict convexity
 rules out two such zeros. Call the unique higher cutoff $x$.
 
 Below the switch the best success exceeds $1/2$, so all optimal
-cutoffs maximize $B_L$. As $L$ rises to $L_*$, continuity on the
+cutoffs maximize $B_L$. As $L$ rises to $`L_*`$, continuity on the
 compact interval $[0,r]$ forces these cutoffs to converge to $x$.
 At the switch exactly two cutoffs are optimal, $x$ and $1/2$.
 Above it only $1/2$ remains. Since $f$ increases with $t$, the
@@ -167,9 +167,9 @@ cutoff $x$ yields success above $1/2$. At $L_0+e$, the polynomial
 bound puts $B_L$ strictly below $1/2$ everywhere. The true switch
 lies between those two leakage levels.
 
-At the true switch, $P'_{1/2}$ vanishes at the true higher cutoff.
+At the true switch, $`P'_{1/2}`$ vanishes at the true higher cutoff.
 The checker expands the derivative at the recorded $x$ as an exact
-quadratic in $L-L_0$. Since $P''_{1/2}\ge4$, the cutoff error is at most one quarter
+quadratic in $L-L_0$. Since $`P''_{1/2}\ge4`$, the cutoff error is at most one quarter
 of the resulting upper bound on the derivative’s absolute value.
 
 ## Run the checks
