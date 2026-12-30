@@ -25,7 +25,7 @@ is fixed, and the loss with $k$ entrants is $\gamma(k-1)^2$.
 Here $\gamma$ is leakage. The [screening table](screening_exponential.csv)
 gives bidder count, leakage, nonentry probability (`q`), surplus
 cutoff, fee, success and the numerical root bracket.
-[Open the vector figure](screening_exponential.pdf).
+[Open Figure 1 as a vector PDF](screening_exponential.pdf).
 
 ## Figure 2. Financing
 
@@ -66,31 +66,47 @@ point gives 50%.
   higher cutoff, both fees and maximum loss from keeping the higher
   fee for each of six positive financing shares.
 
-[Open the vector figure](financing_switch.pdf).
+[Open Figure 2 as a vector PDF](financing_switch.pdf).
 
 ## Figure 3. Three potential bidders
 
-![At leakage 2.8 the higher fee succeeds in 48% of auctions, including 9.6% with two entrants. At leakage 10 the successful pairs disappear, leaving 38.4%. The other policy succeeds in 44.4% in both cases.](entrant_count_comparison.png)
+With the higher fee, the chance of success falls from 48% to 38.4%
+as leakage rises from 2.8 to 10. The lower fee gives 44.4% at either
+level. Auctions with two entrants account for the entire reversal.
 
-With three independent uniform bidders and full financing, a cutoff
-of $4/5$ leaves more than half of all auctions empty. At leakage 2.8,
-successes with two entrants still make this fee preferable to the
-one that maximizes the chance of one entrant. The higher fee is a
-feasible comparison. The figure does not establish its optimality.
+**Higher fee, entry cutoff $4/5$.** With full financing, the auctioneer
+can use all the fee revenue to cover losses. The three bidders draw
+independent uniform values between zero and one, so each enters
+with probability $1/5$. The table groups all auctions by the number
+of entrants $k$ and shows which leakage levels permit success.
 
-At leakage 10 the same fee loses every pair success. The cutoff
-$2/3$ now uniquely maximizes success. Both panels use the same
-classification of outcomes for any independent size distribution
-with mean one and support in $[0.9,1.1]$. The fee values use the
-uniform distribution on that interval.
+| $k$ | Share | Success |
+| ---: | ---: | --- |
+| 0 | 51.2% | No entry |
+| 1 | 38.4% | Both levels |
+| 2 | 9.6% | At 2.8 only |
+| 3 | 0.8% | Neither |
 
-The [outcome table](entrant_count_comparison.csv) records both
-cutoffs, fees and success probabilities. No entry, one successful
-entrant, two successful entrants and failure after entry partition
-each bar. The [scalar values](scalar_values.json) include the fee
-for cutoff $2/3$ under uniform size and a sufficient leakage bound
-for the single-entrant policy. That bound need not be the first
-leakage level where the policy wins.
+At leakage 2.8 the fees cover the loss when two bidders enter.
+The auction fails after entry only when all three enter. That
+happens in **one auction in 125**, or 0.8%. At leakage 10 the fees
+no longer cover the loss with two entrants. The probability of
+failure after entry rises to 10.4%.
 
-[Open the vector figure](entrant_count_comparison.pdf) or
-[rebuild all three figures](../REPRODUCE.md#regenerate-the-original-figures).
+**Lower fee, entry cutoff $2/3$.** The auction succeeds only
+when one bidder enters. At both leakage levels, 29.6% of auctions
+draw no bidders and 25.9% fail after entry.
+
+At leakage 2.8, $4/5$ beats $2/3$ but another cutoff could do better.
+At leakage 10, $2/3$ uniquely maximizes success. It gives the best
+chance of attracting exactly one entrant. Any fee high enough to
+cover the loss with two entrants leaves too many auctions empty.
+
+The [outcome shares](entrant_count_comparison.csv) hold for any
+independent auction size with mean one and values in $[0.9,1.1]$.
+The fees in the CSV assume a uniform distribution on that interval.
+The [scalar values](scalar_values.json) give the fee at $2/3$ and
+a sufficient leakage bound for that cutoff to be optimal. It may
+become optimal sooner.
+
+[Original PNG](entrant_count_comparison.png) · [Vector PDF](entrant_count_comparison.pdf) · [Rebuild all three figures](../REPRODUCE.md#regenerate-the-original-figures)
